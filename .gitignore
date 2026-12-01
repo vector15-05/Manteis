@@ -1,2 +1,14 @@
 books/
 cleaned_novel.txt
+
+*.pdf
+*.epub
+*.txt
+*.jsonl
+*.safetensors
+*.bin
+*.gguf
+*.zip
+checkpoints/
+final_adapter/
+unsloth_compiled_cache/
